@@ -1,0 +1,17 @@
+let bonusBalance = 5000;
+let pokupok = 2;
+let bonus = 10%;
+let bonuss = 20%;
+let bonuspokupka = 5%;
+let Balance;
+
+if (bonusbalance >= 5000) {
+    Balance = bonuss;
+} else {
+    Balance = bonus;
+}
+
+if (pokupok > 2) {
+    Balance = Balance + bonuspokupka;
+}
+console.log("Процент от покупки:" + Balance  = " %");
